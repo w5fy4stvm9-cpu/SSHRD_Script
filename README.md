@@ -1,3 +1,6 @@
+> **Credit:** This is a copy of the [verygenericname](https://github.com/verygenericname) project's [SSHRD_Script](https://github.com/verygenericname/SSHRD_Script). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original BSD-3-Clause license (LICENSE) is kept unchanged.
+
+
 <h1 align="center">SSH Ramdisk Script</h1>
 <p align="center">
   <a href="https://github.com/verygenericname/SSHRD_Script/graphs/contributors" target="_blank">
